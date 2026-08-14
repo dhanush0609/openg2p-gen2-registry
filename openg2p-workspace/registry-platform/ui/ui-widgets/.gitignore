@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-examples/
+
+*.log
+logs/
+
+.env
+.env.local
+
+*.tsbuildinfo
+
+.DS_Store
+
+.vscode/
+.idea/
